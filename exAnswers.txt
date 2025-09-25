@@ -1,0 +1,14 @@
+q1) we're displaying this in the terminal, sudo is unnecessary and presumably doesn't work because fs is a separate module
+
+
+q2) it's entire purpose seems to be a simple if statement error check and outputting to the client in the event, and presumably if it doesn't run into that the fs module handles the output of whatever was passed into the filename parameter
+
+q3) because it executes the code asynchronously, the process of displaying the requested stuff takes longer than the relatively simple task of displaying a string to terminal, and since both tasks can run concurrently, this is the odd but expected result
+
+q4) utf8 is a character standard thing, so the fact it spat out hex at me means that what the output looks like i.e. declaring utf8, needs to be explicitly declared in this context
+
+q5) implicit in response module
+
+q6) some sort of dynamic coding methods
+
+q7) most likely through ajax
